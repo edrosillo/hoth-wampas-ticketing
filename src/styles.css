@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #f9d006;
+  --color-background-light: #f8f8f5;
+  --color-background-dark: #1a1c1e;
+  --color-hoth-blue: #a5f3fc;
+  --color-ice-accent: #e0f2fe;
+  --color-deep-space: #0f172a;
+  --font-display: "Space Grotesk", "sans-serif";
+}
+
+:root {
+  color-scheme: dark;
+}
+
+@layer utilities {
+  .glow-text-yellow {
+    text-shadow: 0 0 10px rgba(249, 208, 6, 0.5);
+  }
+
+  .glow-bar-blue {
+    box-shadow: 0 0 15px rgba(165, 243, 252, 0.3);
+  }
+
+  .stadium-grid {
+    perspective: 1000px;
+  }
+
+  .stadium-tier {
+    transform: rotateX(20deg);
+  }
+}
+
+body {
+  @apply m-0 bg-background-dark text-slate-100 font-display;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
